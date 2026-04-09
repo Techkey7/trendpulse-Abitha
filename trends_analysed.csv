@@ -1,0 +1,72 @@
+id,title,category,score,num_comments,author,collected_at,engagement,is_popular
+47687273,The Git Commands I Run Before Reading Any Code,technology,52,2,grepsedawk,2026-04-08 19:23:02,0.03773584905660377,False
+47679121,Project Glasswing: Securing critical software for the AI era,technology,1300,646,Ryan5453,2026-04-08 19:23:03,0.4965411222136818,True
+47624572,A database of analog cameras that can be 3D printed,technology,105,15,thomasjb,2026-04-08 19:23:09,0.14150943396226415,False
+47675625,Cloudflare targets 2029 for full post-quantum security,technology,333,99,ilreb,2026-04-08 19:23:10,0.2964071856287425,True
+47675013,Dropping Cloudflare for Bunny.net,technology,393,197,shintoist,2026-04-08 19:23:23,0.5,True
+47674606,Show HN: Unicode Steganography,technology,23,4,PatrickVuscan,2026-04-08 19:23:24,0.16666666666666666,False
+47673005,We found an undocumented bug in the Apollo 11 guidance computer code,technology,413,193,henrygarner,2026-04-08 19:23:26,0.46618357487922707,True
+47641528,Apollo Guidance Computer restoration videos,technology,89,11,mariuz,2026-04-08 19:23:35,0.12222222222222222,False
+47660925,Issue: Claude Code is unusable for complex engineering tasks with Feb updates,technology,1309,721,StanAngeloff,2026-04-08 19:23:36,0.5503816793893129,True
+47655367,"Show HN: Gemma Gem – AI model embedded in a browser – no API keys, no cloud",technology,154,20,ikessler,2026-04-08 19:23:53,0.12903225806451613,False
+47664205,Adobe modifies hosts file to detect whether Creative Cloud is installed,technology,331,166,rglullis,2026-04-08 19:23:58,0.5,True
+47649742,Nanocode: The best Claude Code that $200 can buy in pure JAX on TPUs,technology,218,26,desideratum,2026-04-08 19:24:01,0.1187214611872146,False
+47676521,Claude Code login fails with OAuth timeout on Windows,technology,220,295,sh1mmer,2026-04-08 19:24:06,1.334841628959276,False
+47655466,Employers use your personal data to figure out the lowest salary you'll accept,technology,455,287,thisislife2,2026-04-08 19:24:06,0.6293859649122807,True
+47651540,Running Gemma 4 locally with LM Studio's new headless CLI and Claude Code,technology,403,100,vbtechguy,2026-04-08 19:24:09,0.24752475247524752,True
+47667504,Ask HN: How do you handle marketing as a solo technical founder?,technology,118,90,lazarkap,2026-04-08 19:24:09,0.7563025210084033,False
+47633396,Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw,technology,1095,827,firloop,2026-04-08 19:24:11,0.7545620437956204,True
+47672642,Iran threatens OpenAI's Stargate data center in Abu Dhabi,technology,65,1,marksully,2026-04-08 19:24:14,0.015151515151515152,False
+47637757,Embarrassingly simple self-distillation improves code generation,technology,651,200,Anon84,2026-04-08 19:24:18,0.3067484662576687,True
+47652549,Iran's IRGC Publishes Satellite Imagery of OpenAI's $30B Stargate Datacenter,technology,76,40,alvivanco,2026-04-08 19:24:25,0.5194805194805194,False
+47633855,Claude Code Found a Linux Vulnerability Hidden for 23 Years,technology,425,268,eichin,2026-04-08 19:24:28,0.6291079812206573,True
+47673576,Why a new computer is slower than an old computer [video],technology,17,6,tiernano,2026-04-08 19:24:34,0.3333333333333333,False
+47645432,Introduction to Computer Music (2009) [pdf],technology,231,84,luu,2026-04-08 19:24:39,0.3620689655172414,False
+47677853,GLM-5.1: Towards Long-Horizon Tasks,worldnews,535,221,zixuanlimit,2026-04-08 19:24:43,0.4123134328358209,True
+47680124,IPv6 is the only way forward,worldnews,70,179,quaintdev,2026-04-08 19:24:54,2.5211267605633805,False
+47676557,Moving fast in hardware: lessons from lab to $100M ARR,worldnews,105,24,rryan,2026-04-08 19:24:57,0.22641509433962265,False
+47670981,"Three hundred synths, 3 hardware projects, and one app",worldnews,116,18,ductionist,2026-04-08 19:25:07,0.15384615384615385,False
+47683613,ICE acknowledges it is using powerful spyware,worldnews,51,6,dnemmers,2026-04-08 19:25:08,0.11538461538461539,False
+47629021,Global Physics Photowalk: 2025 winners revealed,worldnews,26,1,ibobev,2026-04-08 19:25:11,0.037037037037037035,False
+47686106,Japan relaxes privacy laws to make itself the 'easiest country to develop AI',worldnews,10,2,jeffbobries,2026-04-08 19:25:16,0.18181818181818182,False
+47677952,The Blueprint of a North Korean Attack on Open-Source,worldnews,28,11,brene,2026-04-08 19:25:18,0.3793103448275862,False
+47660954,German police name alleged leaders of GandCrab and REvil ransomware groups,worldnews,318,157,Bender,2026-04-08 19:25:19,0.49216300940438873,True
+47662945,Show HN: GovAuctions lets you browse government auctions at once,worldnews,312,89,player_piano,2026-04-08 19:25:25,0.28434504792332266,True
+47686058,Inside a huge compound where 10k workers scammed people globally,worldnews,5,0,ece,2026-04-08 19:25:28,0.0,False
+47647788,The threat is comfortable drift toward not understanding what you're doing,worldnews,971,616,zaikunzhang,2026-04-08 19:25:47,0.6337448559670782,True
+47680611,"Iranian hackers launching disruptive attacks at U.S. energy, water targets [pdf]",worldnews,31,6,lschueller,2026-04-08 19:25:56,0.1875,False
+47675835,Wireless Festival cancelled after government stops Kanye West entering UK,worldnews,13,1,manarth,2026-04-08 19:26:12,0.07142857142857142,False
+47680862,Iran attempting cyberattacks against U.S. critical infrastructure,worldnews,7,0,elsewhen,2026-04-08 19:26:16,0.0,False
+47653642,Binary obfuscation used in AAA Games,sports,98,38,noztol,2026-04-08 19:26:33,0.3838383838383838,False
+47672778,Breaking the console: a brief history of video game security,sports,93,26,sprado,2026-04-08 19:26:51,0.2765957446808511,False
+47661065,"The team behind a pro-Iran, Lego-themed viral-video campaign",sports,161,257,tantalor,2026-04-08 19:26:59,1.5864197530864197,False
+47664186,"Battle for Wesnoth: open-source, turn-based strategy game",sports,532,160,akyuu,2026-04-08 19:27:04,0.300187617260788,True
+47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,305,189,keepamovin,2026-04-08 19:27:14,0.6176470588235294,True
+47640728,Show HN: A game where you build a GPU,sports,954,186,Jaso1024,2026-04-08 19:27:20,0.19476439790575917,True
+47637377,LÖVE: 2D Game Framework for Lua,sports,413,215,cl3misch,2026-04-08 19:27:26,0.5193236714975845,True
+47681453,"Sports bets on prediction markets ruled to be ""swaps,"" exempt from state laws",sports,18,6,nradov,2026-04-08 19:27:32,0.3157894736842105,False
+47667008,Show HN: I built a site that turns your Steam gaming hours into a RL skill tree,sports,7,4,naorz,2026-04-08 19:28:12,0.5,False
+47627217,Running out of disk space in production,science,205,112,romes,2026-04-08 19:28:24,0.5436893203883495,False
+47665207,SOM: A minimal Smalltalk for teaching of and research on Virtual Machines,science,55,0,tosh,2026-04-08 19:29:08,0.0,False
+47650502,Computational Physics (2nd Edition) (2025),science,183,22,teleforce,2026-04-08 19:29:12,0.11956521739130435,False
+47656303,Case study: recovery of a corrupted 12 TB multi-device pool,science,116,65,salt4034,2026-04-08 19:29:24,0.5555555555555556,False
+47648404,My Google Workspace account suspension,science,369,218,zenincognito,2026-04-08 19:29:53,0.5891891891891892,True
+47629485,A case study in testing with 100+ Claude agents in parallel,science,66,54,thejash,2026-04-08 19:30:00,0.8059701492537313,False
+47657204,Show HN: We built a camera only robot vacuum for less than 300$ (Well almost),entertainment,31,2,indraneelpatil,2026-04-08 19:30:05,0.0625,False
+47681112,Show HN: An interactive map of Tolkien's Middle-earth,entertainment,208,40,frasermarlow,2026-04-08 19:30:09,0.19138755980861244,False
+47680309,Show HN: Gemma 4 Multimodal Fine-Tuner for Apple Silicon,entertainment,179,24,MediaSquirrel,2026-04-08 19:30:13,0.13333333333333333,False
+47673360,Show HN: Brutalist Concrete Laptop Stand (2024),entertainment,753,230,sam-bee,2026-04-08 19:30:17,0.3050397877984085,True
+47674027,Show HN: A cartographer's attempt to realistically map Tolkien's world,entertainment,159,28,intofarlands,2026-04-08 19:30:28,0.175,False
+47673880,Show HN: Pion/handoff – Move WebRTC out of browser and into Go,entertainment,94,17,Sean-Der,2026-04-08 19:30:32,0.17894736842105263,False
+47676044,Show HN: Finalrun – Spec-driven testing using English and vision for mobile apps,entertainment,26,12,ashish004,2026-04-08 19:30:32,0.4444444444444444,False
+47673394,"Show HN: Stop paying for Dropbox/Google Drive, use your own S3 bucket instead",entertainment,238,195,Zm44,2026-04-08 19:30:33,0.8158995815899581,False
+47666024,Show HN: Ghost Pepper – Local hold-to-talk speech-to-text for macOS,entertainment,458,194,MattHart88,2026-04-08 19:30:35,0.4226579520697168,True
+47636579,Show HN: Anos – a hand-written ~100KiB microkernel for x86-64 and RISC-V,entertainment,110,31,noone_youknow,2026-04-08 19:30:36,0.27927927927927926,False
+47682098,Ex-Meta worker investigated for downloading 30k private Facebook photos,entertainment,88,34,1659447091,2026-04-08 19:30:37,0.38202247191011235,False
+47667672,"Show HN: Hippo, biologically inspired memory for AI agents",entertainment,121,24,kitfunso,2026-04-08 19:30:41,0.19672131147540983,False
+47637828,Show HN: Tusk for macOS and Gnome,entertainment,116,45,factorialboy,2026-04-08 19:30:42,0.38461538461538464,False
+47683171,Show HN: Can an AI model fit on a single pixel?,entertainment,6,5,deevelton,2026-04-08 19:30:43,0.7142857142857143,False
+47655408,Show HN: I built a tiny LLM to demystify how language models work,entertainment,894,133,armanified,2026-04-08 19:30:44,0.14860335195530727,True
+47681602,Show HN: Mo – checks GitHub PRs against decisions approved in Slack,entertainment,8,0,oscarcaldera,2026-04-08 19:30:45,0.0,False
+47652007,"Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",entertainment,287,35,karimf,2026-04-08 19:30:50,0.12152777777777778,True
+47665685,Show HN: TTF-DOOM – A raycaster running inside TrueType font hinting,entertainment,65,12,4RH1T3CT0R,2026-04-08 19:30:51,0.18181818181818182,False

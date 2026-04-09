@@ -1,0 +1,72 @@
+id,title,category,score,num_comments,author,collected_at
+47687273,The Git Commands I Run Before Reading Any Code,technology,52,2,grepsedawk,2026-04-08 19:23:02
+47679121,Project Glasswing: Securing critical software for the AI era,technology,1300,646,Ryan5453,2026-04-08 19:23:03
+47624572,A database of analog cameras that can be 3D printed,technology,105,15,thomasjb,2026-04-08 19:23:09
+47675625,Cloudflare targets 2029 for full post-quantum security,technology,333,99,ilreb,2026-04-08 19:23:10
+47675013,Dropping Cloudflare for Bunny.net,technology,393,197,shintoist,2026-04-08 19:23:23
+47674606,Show HN: Unicode Steganography,technology,23,4,PatrickVuscan,2026-04-08 19:23:24
+47673005,We found an undocumented bug in the Apollo 11 guidance computer code,technology,413,193,henrygarner,2026-04-08 19:23:26
+47641528,Apollo Guidance Computer restoration videos,technology,89,11,mariuz,2026-04-08 19:23:35
+47660925,Issue: Claude Code is unusable for complex engineering tasks with Feb updates,technology,1309,721,StanAngeloff,2026-04-08 19:23:36
+47655367,"Show HN: Gemma Gem – AI model embedded in a browser – no API keys, no cloud",technology,154,20,ikessler,2026-04-08 19:23:53
+47664205,Adobe modifies hosts file to detect whether Creative Cloud is installed,technology,331,166,rglullis,2026-04-08 19:23:58
+47649742,Nanocode: The best Claude Code that $200 can buy in pure JAX on TPUs,technology,218,26,desideratum,2026-04-08 19:24:01
+47676521,Claude Code login fails with OAuth timeout on Windows,technology,220,295,sh1mmer,2026-04-08 19:24:06
+47655466,Employers use your personal data to figure out the lowest salary you'll accept,technology,455,287,thisislife2,2026-04-08 19:24:06
+47651540,Running Gemma 4 locally with LM Studio's new headless CLI and Claude Code,technology,403,100,vbtechguy,2026-04-08 19:24:09
+47667504,Ask HN: How do you handle marketing as a solo technical founder?,technology,118,90,lazarkap,2026-04-08 19:24:09
+47633396,Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw,technology,1095,827,firloop,2026-04-08 19:24:11
+47672642,Iran threatens OpenAI's Stargate data center in Abu Dhabi,technology,65,1,marksully,2026-04-08 19:24:14
+47637757,Embarrassingly simple self-distillation improves code generation,technology,651,200,Anon84,2026-04-08 19:24:18
+47652549,Iran's IRGC Publishes Satellite Imagery of OpenAI's $30B Stargate Datacenter,technology,76,40,alvivanco,2026-04-08 19:24:25
+47633855,Claude Code Found a Linux Vulnerability Hidden for 23 Years,technology,425,268,eichin,2026-04-08 19:24:28
+47673576,Why a new computer is slower than an old computer [video],technology,17,6,tiernano,2026-04-08 19:24:34
+47645432,Introduction to Computer Music (2009) [pdf],technology,231,84,luu,2026-04-08 19:24:39
+47677853,GLM-5.1: Towards Long-Horizon Tasks,worldnews,535,221,zixuanlimit,2026-04-08 19:24:43
+47680124,IPv6 is the only way forward,worldnews,70,179,quaintdev,2026-04-08 19:24:54
+47676557,Moving fast in hardware: lessons from lab to $100M ARR,worldnews,105,24,rryan,2026-04-08 19:24:57
+47670981,"Three hundred synths, 3 hardware projects, and one app",worldnews,116,18,ductionist,2026-04-08 19:25:07
+47683613,ICE acknowledges it is using powerful spyware,worldnews,51,6,dnemmers,2026-04-08 19:25:08
+47629021,Global Physics Photowalk: 2025 winners revealed,worldnews,26,1,ibobev,2026-04-08 19:25:11
+47686106,Japan relaxes privacy laws to make itself the 'easiest country to develop AI',worldnews,10,2,jeffbobries,2026-04-08 19:25:16
+47677952,The Blueprint of a North Korean Attack on Open-Source,worldnews,28,11,brene,2026-04-08 19:25:18
+47660954,German police name alleged leaders of GandCrab and REvil ransomware groups,worldnews,318,157,Bender,2026-04-08 19:25:19
+47662945,Show HN: GovAuctions lets you browse government auctions at once,worldnews,312,89,player_piano,2026-04-08 19:25:25
+47686058,Inside a huge compound where 10k workers scammed people globally,worldnews,5,0,ece,2026-04-08 19:25:28
+47647788,The threat is comfortable drift toward not understanding what you're doing,worldnews,971,616,zaikunzhang,2026-04-08 19:25:47
+47680611,"Iranian hackers launching disruptive attacks at U.S. energy, water targets [pdf]",worldnews,31,6,lschueller,2026-04-08 19:25:56
+47675835,Wireless Festival cancelled after government stops Kanye West entering UK,worldnews,13,1,manarth,2026-04-08 19:26:12
+47680862,Iran attempting cyberattacks against U.S. critical infrastructure,worldnews,7,0,elsewhen,2026-04-08 19:26:16
+47653642,Binary obfuscation used in AAA Games,sports,98,38,noztol,2026-04-08 19:26:33
+47672778,Breaking the console: a brief history of video game security,sports,93,26,sprado,2026-04-08 19:26:51
+47661065,"The team behind a pro-Iran, Lego-themed viral-video campaign",sports,161,257,tantalor,2026-04-08 19:26:59
+47664186,"Battle for Wesnoth: open-source, turn-based strategy game",sports,532,160,akyuu,2026-04-08 19:27:04
+47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,305,189,keepamovin,2026-04-08 19:27:14
+47640728,Show HN: A game where you build a GPU,sports,954,186,Jaso1024,2026-04-08 19:27:20
+47637377,LÖVE: 2D Game Framework for Lua,sports,413,215,cl3misch,2026-04-08 19:27:26
+47681453,"Sports bets on prediction markets ruled to be ""swaps,"" exempt from state laws",sports,18,6,nradov,2026-04-08 19:27:32
+47667008,Show HN: I built a site that turns your Steam gaming hours into a RL skill tree,sports,7,4,naorz,2026-04-08 19:28:12
+47627217,Running out of disk space in production,science,205,112,romes,2026-04-08 19:28:24
+47665207,SOM: A minimal Smalltalk for teaching of and research on Virtual Machines,science,55,0,tosh,2026-04-08 19:29:08
+47650502,Computational Physics (2nd Edition) (2025),science,183,22,teleforce,2026-04-08 19:29:12
+47656303,Case study: recovery of a corrupted 12 TB multi-device pool,science,116,65,salt4034,2026-04-08 19:29:24
+47648404,My Google Workspace account suspension,science,369,218,zenincognito,2026-04-08 19:29:53
+47629485,A case study in testing with 100+ Claude agents in parallel,science,66,54,thejash,2026-04-08 19:30:00
+47657204,Show HN: We built a camera only robot vacuum for less than 300$ (Well almost),entertainment,31,2,indraneelpatil,2026-04-08 19:30:05
+47681112,Show HN: An interactive map of Tolkien's Middle-earth,entertainment,208,40,frasermarlow,2026-04-08 19:30:09
+47680309,Show HN: Gemma 4 Multimodal Fine-Tuner for Apple Silicon,entertainment,179,24,MediaSquirrel,2026-04-08 19:30:13
+47673360,Show HN: Brutalist Concrete Laptop Stand (2024),entertainment,753,230,sam-bee,2026-04-08 19:30:17
+47674027,Show HN: A cartographer's attempt to realistically map Tolkien's world,entertainment,159,28,intofarlands,2026-04-08 19:30:28
+47673880,Show HN: Pion/handoff – Move WebRTC out of browser and into Go,entertainment,94,17,Sean-Der,2026-04-08 19:30:32
+47676044,Show HN: Finalrun – Spec-driven testing using English and vision for mobile apps,entertainment,26,12,ashish004,2026-04-08 19:30:32
+47673394,"Show HN: Stop paying for Dropbox/Google Drive, use your own S3 bucket instead",entertainment,238,195,Zm44,2026-04-08 19:30:33
+47666024,Show HN: Ghost Pepper – Local hold-to-talk speech-to-text for macOS,entertainment,458,194,MattHart88,2026-04-08 19:30:35
+47636579,Show HN: Anos – a hand-written ~100KiB microkernel for x86-64 and RISC-V,entertainment,110,31,noone_youknow,2026-04-08 19:30:36
+47682098,Ex-Meta worker investigated for downloading 30k private Facebook photos,entertainment,88,34,1659447091,2026-04-08 19:30:37
+47667672,"Show HN: Hippo, biologically inspired memory for AI agents",entertainment,121,24,kitfunso,2026-04-08 19:30:41
+47637828,Show HN: Tusk for macOS and Gnome,entertainment,116,45,factorialboy,2026-04-08 19:30:42
+47683171,Show HN: Can an AI model fit on a single pixel?,entertainment,6,5,deevelton,2026-04-08 19:30:43
+47655408,Show HN: I built a tiny LLM to demystify how language models work,entertainment,894,133,armanified,2026-04-08 19:30:44
+47681602,Show HN: Mo – checks GitHub PRs against decisions approved in Slack,entertainment,8,0,oscarcaldera,2026-04-08 19:30:45
+47652007,"Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",entertainment,287,35,karimf,2026-04-08 19:30:50
+47665685,Show HN: TTF-DOOM – A raycaster running inside TrueType font hinting,entertainment,65,12,4RH1T3CT0R,2026-04-08 19:30:51
